@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biografi Khulafaur Rasyidin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        .arabic-font { font-family: 'Amiri', serif; }
+        .main-font { font-family: 'Inter', sans-serif; }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .timeline-line {
+            background: linear-gradient(to bottom, #3b82f6, #8b5cf6);
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.6s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="main-font bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">الخلفاء الراشدون</h1>
+            <h2 class="text-2xl md:text-3xl font-semibold mb-2">Khulafaur Rasyidin</h2>
+            <p class="text-lg opacity-90 max-w-2xl mx-auto">Empat Khalifah Pertama yang Mendapat Petunjuk dalam Islam</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center space-x-8 py-4">
+                <button onclick="showKhalifah('abu-bakr')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-colors hover:bg-blue-100 hover:text-blue-600" data-khalifah="abu-bakr">Abu Bakr</button>
+                <button onclick="showKhalifah('umar')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-colors hover:bg-blue-100 hover:text-blue-600" data-khalifah="umar">Umar bin Khattab</button>
+                <button onclick="showKhalifah('utsman')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-colors hover:bg-blue-100 hover:text-blue-600" data-khalifah="utsman">Utsman bin Affan</button>
+                <button onclick="showKhalifah('ali')" class="nav-btn px-4 py-2 rounded-lg font-medium transition-colors hover:bg-blue-100 hover:text-blue-600" data-khalifah="ali">Ali bin Abi Thalib</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-8">
+        <!-- Overview Section -->
+        <section id="overview" class="mb-12 fade-in">
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+                <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">Pengantar Khulafaur Rasyidin</h3>
+                
+                <!-- Mathnology Branding -->
+                <div class="text-center mb-8">
+                    <img src="https://raw.githubusercontent.com/mathnology/Penelitian-Relevan/refs/heads/main/gif%20mathnology.gif" 
+                         alt="Mathnology" 
+                         class="mx-auto rounded-xl shadow-lg max-w-xs w-full h-auto"
+                         onerror="this.style.display='none';">
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Khulafaur Rasyidin (الخلفاء الراشدون) adalah empat khalifah pertama setelah wafatnya Nabi Muhammad ﷺ yang mendapat petunjuk dari Allah SWT. Mereka memimpin umat Islam dengan penuh kebijaksanaan dan keadilan.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                            Periode kepemimpinan mereka (632-661 M) dikenal sebagai masa keemasan Islam awal, di mana wilayah Islam berkembang pesat dan ajaran Islam tersebar luas.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-gradient-to-br from-blue-500 to-purple-600 rounded-full w-48 h-48 mx-auto flex items-center justify-center text-white">
+                            <div class="text-center">
+                                <div class="text-4xl arabic-font mb-2">☪</div>
+                                <div class="text-sm font-semibold">632 - 661 M</div>
+                                <div class="text-xs opacity-80">29 Tahun</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Khalifah Details -->
+        <section id="khalifah-details">
+            <!-- Abu Bakr -->
+            <div id="abu-bakr" class="khalifah-content hidden">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden mb-8">
+                    <div class="bg-gradient-to-r from-amber-500 to-orange-600 text-white p-8">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">Abu Bakr As-Siddiq</h2>
+                                <p class="text-xl opacity-90 arabic-font">أبو بكر الصديق</p>
+                                <p class="mt-2 opacity-80">Khalifah Pertama (632-634 M)</p>
+                            </div>
+                            <div class="text-6xl opacity-20">1</div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <div class="md:col-span-2">
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Biografi Singkat</h4>
+                                <p class="text-gray-600 leading-relaxed mb-4">
+                                    Abu Bakr As-Siddiq (573-634 M) adalah sahabat terdekat Nabi Muhammad ﷺ dan orang pertama yang masuk Islam dari kalangan laki-laki dewasa. Nama aslinya adalah Abdullah bin Abi Quhafah.
+                                </p>
+                                <p class="text-gray-600 leading-relaxed mb-6">
+                                    Beliau mendapat gelar "As-Siddiq" (yang membenarkan) karena selalu membenarkan segala perkataan Rasulullah ﷺ tanpa ragu, termasuk peristiwa Isra Mi'raj.
+                                </p>
+                                
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Prestasi Utama</h4>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="bg-amber-100 text-amber-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Menyatukan kembali suku-suku Arab yang murtad (Perang Riddah)</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-amber-100 text-amber-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Mengumpulkan Al-Quran dalam satu mushaf</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-amber-100 text-amber-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Memulai ekspansi Islam ke Syam dan Irak</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <div class="bg-gray-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-gray-800 mb-4">Informasi Pribadi</h4>
+                                    <div class="space-y-3 text-sm">
+                                        <div>
+                                            <span class="font-medium text-gray-600">Nama Lengkap:</span>
+                                            <p class="text-gray-800">Abdullah bin Abi Quhafah</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Masa Khalifah:</span>
+                                            <p class="text-gray-800">8 Juni 632 - 23 Agustus 634 M</p>
+                                            <p class="text-xs text-gray-500">(2 tahun, 2 bulan, 15 hari)</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Usia Wafat:</span>
+                                            <p class="text-gray-800">61 tahun</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Gelar:</span>
+                                            <p class="text-gray-800">As-Siddiq (Yang Membenarkan)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-6 bg-amber-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-amber-800 mb-3">Kata Mutiara</h4>
+                                    <blockquote class="text-amber-700 italic text-sm leading-relaxed">
+                                        "Aku telah diangkat menjadi pemimpin kalian, padahal aku bukanlah yang terbaik di antara kalian. Jika aku berbuat baik, maka bantulah aku. Jika aku berbuat salah, maka luruskanlah aku."
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Umar bin Khattab -->
+            <div id="umar" class="khalifah-content hidden">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden mb-8">
+                    <div class="bg-gradient-to-r from-green-500 to-teal-600 text-white p-8">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">Umar bin Khattab</h2>
+                                <p class="text-xl opacity-90 arabic-font">عمر بن الخطاب</p>
+                                <p class="mt-2 opacity-80">Khalifah Kedua (634-644 M)</p>
+                            </div>
+                            <div class="text-6xl opacity-20">2</div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <div class="md:col-span-2">
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Biografi Singkat</h4>
+                                <p class="text-gray-600 leading-relaxed mb-4">
+                                    Umar bin Khattab (584-644 M) adalah khalifah kedua yang dikenal dengan keadilan dan ketegasannya. Sebelum masuk Islam, beliau adalah salah satu musuh Islam yang paling keras, namun setelah masuk Islam menjadi pembela yang gigih.
+                                </p>
+                                <p class="text-gray-600 leading-relaxed mb-6">
+                                    Beliau mendapat gelar "Al-Faruq" (yang membedakan antara hak dan batil) karena kemampuannya dalam menegakkan keadilan dan membedakan yang benar dari yang salah.
+                                </p>
+                                
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Prestasi Utama</h4>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="bg-green-100 text-green-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Memperluas wilayah Islam hingga Persia, Mesir, dan Syam</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-green-100 text-green-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Membuat sistem administrasi pemerintahan yang teratur</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-green-100 text-green-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Menetapkan kalender Hijriah</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-green-100 text-green-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Membangun Baitul Mal (kas negara)</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <div class="bg-gray-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-gray-800 mb-4">Informasi Pribadi</h4>
+                                    <div class="space-y-3 text-sm">
+                                        <div>
+                                            <span class="font-medium text-gray-600">Nama Lengkap:</span>
+                                            <p class="text-gray-800">Umar bin Khattab bin Nufail</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Masa Khalifah:</span>
+                                            <p class="text-gray-800">23 Agustus 634 - 3 November 644 M</p>
+                                            <p class="text-xs text-gray-500">(10 tahun, 2 bulan, 11 hari)</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Usia Wafat:</span>
+                                            <p class="text-gray-800">60 tahun</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Gelar:</span>
+                                            <p class="text-gray-800">Al-Faruq (Pembeda Hak-Batil)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-6 bg-green-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-green-800 mb-3">Kata Mutiara</h4>
+                                    <blockquote class="text-green-700 italic text-sm leading-relaxed">
+                                        "Sejak kapan kalian memperbudak manusia, padahal mereka dilahirkan dalam keadaan merdeka?"
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Utsman bin Affan -->
+            <div id="utsman" class="khalifah-content hidden">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden mb-8">
+                    <div class="bg-gradient-to-r from-purple-500 to-indigo-600 text-white p-8">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">Utsman bin Affan</h2>
+                                <p class="text-xl opacity-90 arabic-font">عثمان بن عفان</p>
+                                <p class="mt-2 opacity-80">Khalifah Ketiga (644-656 M)</p>
+                            </div>
+                            <div class="text-6xl opacity-20">3</div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <div class="md:col-span-2">
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Biografi Singkat</h4>
+                                <p class="text-gray-600 leading-relaxed mb-4">
+                                    Utsman bin Affan (576-656 M) adalah khalifah ketiga yang dikenal dengan kemurahan hati dan kesalehannya. Beliau adalah salah satu dari sepuluh sahabat yang dijamin masuk surga (Asharah Mubasysyarah).
+                                </p>
+                                <p class="text-gray-600 leading-relaxed mb-6">
+                                    Beliau mendapat gelar "Dzun Nurain" (pemilik dua cahaya) karena menikahi dua putri Rasulullah ﷺ, yaitu Ruqayyah dan Ummu Kultsum.
+                                </p>
+                                
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Prestasi Utama</h4>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="bg-purple-100 text-purple-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Menyatukan Al-Quran dalam satu mushaf (Mushaf Utsmani)</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-purple-100 text-purple-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Memperluas wilayah Islam hingga Afrika Utara dan Asia Tengah</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-purple-100 text-purple-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Membangun armada laut Islam pertama</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-purple-100 text-purple-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Memperluas Masjidil Haram dan Masjid Nabawi</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <div class="bg-gray-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-gray-800 mb-4">Informasi Pribadi</h4>
+                                    <div class="space-y-3 text-sm">
+                                        <div>
+                                            <span class="font-medium text-gray-600">Nama Lengkap:</span>
+                                            <p class="text-gray-800">Utsman bin Affan bin Abil Ash</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Masa Khalifah:</span>
+                                            <p class="text-gray-800">3 November 644 - 17 Juni 656 M</p>
+                                            <p class="text-xs text-gray-500">(11 tahun, 7 bulan, 14 hari)</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Usia Wafat:</span>
+                                            <p class="text-gray-800">80 tahun</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Gelar:</span>
+                                            <p class="text-gray-800">Dzun Nurain (Pemilik Dua Cahaya)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-6 bg-purple-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-purple-800 mb-3">Kata Mutiara</h4>
+                                    <blockquote class="text-purple-700 italic text-sm leading-relaxed">
+                                        "Allah SWT menyukai hamba yang bertakwa, kaya (tidak membutuhkan orang lain), dan tersembunyi (tidak sombong)."
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ali bin Abi Thalib -->
+            <div id="ali" class="khalifah-content hidden">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden mb-8">
+                    <div class="bg-gradient-to-r from-red-500 to-pink-600 text-white p-8">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h2 class="text-3xl font-bold mb-2">Ali bin Abi Thalib</h2>
+                                <p class="text-xl opacity-90 arabic-font">علي بن أبي طالب</p>
+                                <p class="mt-2 opacity-80">Khalifah Keempat (656-661 M)</p>
+                            </div>
+                            <div class="text-6xl opacity-20">4</div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8">
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <div class="md:col-span-2">
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Biografi Singkat</h4>
+                                <p class="text-gray-600 leading-relaxed mb-4">
+                                    Ali bin Abi Thalib (599-661 M) adalah khalifah keempat dan terakhir dari Khulafaur Rasyidin. Beliau adalah sepupu dan menantu Nabi Muhammad ﷺ, serta orang pertama yang masuk Islam dari kalangan anak-anak.
+                                </p>
+                                <p class="text-gray-600 leading-relaxed mb-6">
+                                    Beliau dikenal dengan keberanian, keilmuan, dan kebijaksanaannya. Ali juga terkenal sebagai penyair dan ahli retorika yang handal.
+                                </p>
+                                
+                                <h4 class="text-xl font-semibold text-gray-800 mb-4">Prestasi Utama</h4>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="bg-red-100 text-red-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Menegakkan keadilan dan mengembalikan harta negara yang dikorupsi</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-red-100 text-red-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Memindahkan ibu kota dari Madinah ke Kufah</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-red-100 text-red-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Mengembangkan ilmu nahwu (tata bahasa Arab)</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="bg-red-100 text-red-600 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">✓</span>
+                                        <span class="text-gray-600">Meninggalkan karya sastra "Nahj al-Balaghah"</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <div class="bg-gray-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-gray-800 mb-4">Informasi Pribadi</h4>
+                                    <div class="space-y-3 text-sm">
+                                        <div>
+                                            <span class="font-medium text-gray-600">Nama Lengkap:</span>
+                                            <p class="text-gray-800">Ali bin Abi Thalib bin Abdul Muthalib</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Masa Khalifah:</span>
+                                            <p class="text-gray-800">17 Juni 656 - 29 Januari 661 M</p>
+                                            <p class="text-xs text-gray-500">(4 tahun, 7 bulan, 12 hari)</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Usia Wafat:</span>
+                                            <p class="text-gray-800">62 tahun</p>
+                                        </div>
+                                        <div>
+                                            <span class="font-medium text-gray-600">Gelar:</span>
+                                            <p class="text-gray-800">Asadullah (Singa Allah)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-6 bg-red-50 rounded-xl p-6">
+                                    <h4 class="font-semibold text-red-800 mb-3">Kata Mutiara</h4>
+                                    <blockquote class="text-red-700 italic text-sm leading-relaxed">
+                                        "Nilai seseorang terletak pada kebaikan yang dilakukannya."
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="mb-12">
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+                <h3 class="text-3xl font-bold text-gray-800 mb-8 text-center">Timeline Khulafaur Rasyidin</h3>
+                <div class="relative">
+                    <div class="timeline-line absolute left-1/2 transform -translate-x-1/2 w-1 h-full rounded-full"></div>
+                    
+                    <div class="space-y-12">
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8 text-right">
+                                <div class="bg-amber-50 rounded-lg p-4">
+                                    <h4 class="font-bold text-amber-800">Abu Bakr As-Siddiq</h4>
+                                    <p class="text-sm text-amber-600">632-634 M (2 tahun)</p>
+                                    <p class="text-xs text-gray-600 mt-1">Perang Riddah & Pengumpulan Al-Quran</p>
+                                </div>
+                            </div>
+                            <div class="w-8 h-8 bg-amber-500 rounded-full border-4 border-white shadow-lg flex items-center justify-center text-white font-bold text-sm z-10">1</div>
+                            <div class="w-1/2 pl-8"></div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8"></div>
+                            <div class="w-8 h-8 bg-green-500 rounded-full border-4 border-white shadow-lg flex items-center justify-center text-white font-bold text-sm z-10">2</div>
+                            <div class="w-1/2 pl-8">
+                                <div class="bg-green-50 rounded-lg p-4">
+                                    <h4 class="font-bold text-green-800">Umar bin Khattab</h4>
+                                    <p class="text-sm text-green-600">634-644 M (10 tahun)</p>
+                                    <p class="text-xs text-gray-600 mt-1">Ekspansi Besar & Sistem Administrasi</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8 text-right">
+                                <div class="bg-purple-50 rounded-lg p-4">
+                                    <h4 class="font-bold text-purple-800">Utsman bin Affan</h4>
+                                    <p class="text-sm text-purple-600">644-656 M (12 tahun)</p>
+                                    <p class="text-xs text-gray-600 mt-1">Mushaf Utsmani & Armada Laut</p>
+                                </div>
+                            </div>
+                            <div class="w-8 h-8 bg-purple-500 rounded-full border-4 border-white shadow-lg flex items-center justify-center text-white font-bold text-sm z-10">3</div>
+                            <div class="w-1/2 pl-8"></div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-1/2 pr-8"></div>
+                            <div class="w-8 h-8 bg-red-500 rounded-full border-4 border-white shadow-lg flex items-center justify-center text-white font-bold text-sm z-10">4</div>
+                            <div class="w-1/2 pl-8">
+                                <div class="bg-red-50 rounded-lg p-4">
+                                    <h4 class="font-bold text-red-800">Ali bin Abi Thalib</h4>
+                                    <p class="text-sm text-red-600">656-661 M (5 tahun)</p>
+                                    <p class="text-xs text-gray-600 mt-1">Penegakan Keadilan & Ilmu Nahwu</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Summary Cards -->
+        <section class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📅</span>
+                    </div>
+                    <h4 class="font-bold text-gray-800 mb-2">Total Periode</h4>
+                    <p class="text-3xl font-bold text-blue-600">29 Tahun</p>
+                    <p class="text-sm text-gray-500">632-661 Masehi</p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🌍</span>
+                    </div>
+                    <h4 class="font-bold text-gray-800 mb-2">Wilayah Ekspansi</h4>
+                    <p class="text-3xl font-bold text-green-600">3 Benua</p>
+                    <p class="text-sm text-gray-500">Asia, Afrika, Eropa</p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📖</span>
+                    </div>
+                    <h4 class="font-bold text-gray-800 mb-2">Kodifikasi</h4>
+                    <p class="text-3xl font-bold text-purple-600">Al-Quran</p>
+                    <p class="text-sm text-gray-500">Mushaf Utsmani</p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">⚖️</span>
+                    </div>
+                    <h4 class="font-bold text-gray-800 mb-2">Prinsip Utama</h4>
+                    <p class="text-3xl font-bold text-amber-600">Keadilan</p>
+                    <p class="text-sm text-gray-500">& Kebijaksanaan</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-2">
+                <span class="text-2xl">🔬</span>
+                <p class="text-lg font-semibold text-blue-400">2025 Mathnology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showKhalifah(khalifah) {
+            // Hide overview and all khalifah content
+            document.getElementById('overview').style.display = 'none';
+            const contents = document.querySelectorAll('.khalifah-content');
+            contents.forEach(content => {
+                content.classList.add('hidden');
+            });
+            
+            // Show selected khalifah
+            document.getElementById(khalifah).classList.remove('hidden');
+            document.getElementById(khalifah).classList.add('fade-in');
+            
+            // Update navigation buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white');
+                btn.classList.add('text-gray-600');
+            });
+            
+            const activeBtn = document.querySelector(`[data-khalifah="${khalifah}"]`);
+            activeBtn.classList.add('bg-blue-600', 'text-white');
+            activeBtn.classList.remove('text-gray-600');
+            
+            // Smooth scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        // Initialize - show overview by default
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('overview').style.display = 'block';
+        });
+        
+        // Add click handlers for timeline items
+        document.addEventListener('DOMContentLoaded', function() {
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            timelineItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const khalifah = this.dataset.khalifah;
+                    if (khalifah) {
+                        showKhalifah(khalifah);
+                    }
+                });
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97252f2d73295ff6',t:'MTc1NTcyNzQ0NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
